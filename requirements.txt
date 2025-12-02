@@ -1,0 +1,7 @@
+playwright
+pymongo
+nltk
+yake
+streamlit
+schedule
+pandas
